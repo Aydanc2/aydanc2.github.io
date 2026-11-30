@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050a14">
+  <title>LARPSoc Krillion</title>
+  <meta name="description" content="LARPSoc Krillion">
+  <link rel="canonical" href="https://larpsoc.github.io">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LARPSoc Krillion">
+  <meta property="og:description" content="LARPSoc Krillion">
+  <meta property="og:url" content="https://larpsoc.github.io/">
+  <meta property="og:image" content="https://larpsoc.github.io/assets/tiers/krillion.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": "https://larpsoc.github.io/#app",
+    "name": "LARPSoc Krillion",
+    "url": "https://larpsoc.github.io/",
+    "description": "LARPSoc Krillion",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "browserRequirements": "Requires JavaScript",
+    "featureList": ["Larp prompts and accepted answers", "rarity tiers", "25-second timer"]
+  }
+  </script>
+  <link rel="icon" href="assets/tiers/krillion.png">
+  <link rel="preload" href="assets/VT323-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="vendor/descent.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="ds-root" data-world="ocean" data-phase="intro">
+    <div id="ocean" aria-hidden="false"></div>
+    <button id="menu" type="button" aria-label="Open dive menu" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" shape-rendering="crispEdges"><path d="M2 3h16v3H2zm0 6h16v3H2zm0 6h16v3H2z"/></svg></button>
+    <div id="controls"></div>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title"></dialog>
+  <div id="notice" role="status"></div>
+  <noscript>Enable JavaScript to create and play dives.</noscript>
+</body>
+</html>
