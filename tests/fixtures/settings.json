@@ -1,0 +1,10 @@
+{
+  "title": "LARPSoc KRILLION",
+  "tagline": "Think rarer. Dive deeper.",
+  "questionsPerDive": 7,
+  "metresPerPoint": 10,
+  "allowReplay": false,
+  "shareTemplate": "{title}\nDaily Dive — {date}\n{rows}\nTOTAL: {points} POINTS\nDEPTH: {depth} METRES",
+  "shareRow": "Q{number}: {rarity} — {points} points",
+  "intro": "Seven questions. One answer each. How deep can you go?"
+}

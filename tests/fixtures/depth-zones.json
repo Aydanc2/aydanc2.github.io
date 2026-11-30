@@ -1,0 +1,32 @@
+[
+  {
+    "depth": 0,
+    "name": "Surface",
+    "colour": "#176c85"
+  },
+  {
+    "depth": 100,
+    "name": "Twilight",
+    "colour": "#14536e"
+  },
+  {
+    "depth": 200,
+    "name": "Deep twilight",
+    "colour": "#123c59"
+  },
+  {
+    "depth": 1000,
+    "name": "Midnight",
+    "colour": "#14243f"
+  },
+  {
+    "depth": 4000,
+    "name": "Abyssal",
+    "colour": "#10172e"
+  },
+  {
+    "depth": 6000,
+    "name": "Hadal trench",
+    "colour": "#100f23"
+  }
+]

@@ -1,0 +1,709 @@
+{
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": "penguins",
+      "category": "Nature",
+      "prompt": "Name a species of penguin.",
+      "answers": [
+        {
+          "text": "Emperor penguin",
+          "aliases": [
+            "emperor"
+          ],
+          "rarity": "common"
+        },
+        {
+          "text": "King penguin",
+          "aliases": [
+            "king"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Gentoo penguin",
+          "aliases": [
+            "gentoo"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Galápagos penguin",
+          "aliases": [
+            "galapagos"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Yellow-eyed penguin",
+          "aliases": [
+            "hoiho"
+          ],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Snares penguin",
+          "aliases": [
+            "snares crested penguin"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Erect-crested penguin",
+          "aliases": [],
+          "rarity": "krillion"
+        },
+        {
+          "text": "Adélie penguin",
+          "aliases": [
+            "adelie"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Chinstrap penguin",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Little penguin",
+          "aliases": [
+            "little blue penguin",
+            "fairy penguin"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "African penguin",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Humboldt penguin",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Magellanic penguin",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Macaroni penguin",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Royal penguin",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Fiordland penguin",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Northern rockhopper penguin",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Southern rockhopper penguin",
+          "aliases": [],
+          "rarity": "very-rare"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea",
+        "penguin",
+        "polar bear"
+      ]
+    },
+    {
+      "id": "elements",
+      "category": "Science",
+      "prompt": "Name a chemical element with atomic number greater than 20.",
+      "answers": [
+        {
+          "text": "Iron",
+          "aliases": [
+            "Fe"
+          ],
+          "rarity": "common"
+        },
+        {
+          "text": "Copper",
+          "aliases": [
+            "Cu"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Gold",
+          "aliases": [
+            "Au"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Tungsten",
+          "aliases": [
+            "W"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Ruthenium",
+          "aliases": [
+            "Ru"
+          ],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Hafnium",
+          "aliases": [
+            "Hf"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Rutherfordium",
+          "aliases": [
+            "Rf"
+          ],
+          "rarity": "krillion"
+        },
+        {
+          "text": "Silver",
+          "aliases": [
+            "Ag"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Zinc",
+          "aliases": [
+            "Zn"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Lead",
+          "aliases": [
+            "Pb"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Uranium",
+          "aliases": [
+            "U"
+          ],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Titanium",
+          "aliases": [
+            "Ti"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Nickel",
+          "aliases": [
+            "Ni"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Chromium",
+          "aliases": [
+            "Cr"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Platinum",
+          "aliases": [
+            "Pt"
+          ],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Oganesson",
+          "aliases": [
+            "Og"
+          ],
+          "rarity": "exceptional"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea"
+      ]
+    },
+    {
+      "id": "capitals",
+      "category": "Geography",
+      "prompt": "Name a national capital in South America.",
+      "answers": [
+        {
+          "text": "Buenos Aires",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "text": "Brasília",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Lima",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Quito",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Asunción",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Paramaribo",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Georgetown",
+          "aliases": [],
+          "rarity": "krillion"
+        },
+        {
+          "text": "Bogotá",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Santiago",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Caracas",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Montevideo",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Sucre",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "La Paz",
+          "aliases": [],
+          "rarity": "rare"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea"
+      ]
+    },
+    {
+      "id": "moons",
+      "category": "Space",
+      "prompt": "Name a natural satellite of Jupiter.",
+      "answers": [
+        {
+          "text": "Europa",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "text": "Io",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Ganymede",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Callisto",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Amalthea",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Himalia",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Carme",
+          "aliases": [],
+          "rarity": "krillion"
+        },
+        {
+          "text": "Elara",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Pasiphae",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Sinope",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Leda",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Thebe",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Metis",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Adrastea",
+          "aliases": [],
+          "rarity": "very-rare"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea"
+      ]
+    },
+    {
+      "id": "languages",
+      "category": "Computing",
+      "prompt": "Name a programming language.",
+      "answers": [
+        {
+          "text": "Python",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "text": "Java",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "C++",
+          "aliases": [
+            "cpp"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Rust",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Haskell",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Erlang",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Forth",
+          "aliases": [],
+          "rarity": "krillion"
+        },
+        {
+          "text": "C",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "JavaScript",
+          "aliases": [
+            "js"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "TypeScript",
+          "aliases": [
+            "ts"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Ruby",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Go",
+          "aliases": [
+            "Golang"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Swift",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Kotlin",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Fortran",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "COBOL",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Ada",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Lisp",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Lua",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Pascal",
+          "aliases": [],
+          "rarity": "exceptional"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea"
+      ]
+    },
+    {
+      "id": "bones",
+      "category": "Anatomy",
+      "prompt": "Name a bone in the human skull.",
+      "answers": [
+        {
+          "text": "Mandible",
+          "aliases": [
+            "lower jaw"
+          ],
+          "rarity": "common"
+        },
+        {
+          "text": "Frontal bone",
+          "aliases": [
+            "frontal"
+          ],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Temporal bone",
+          "aliases": [
+            "temporal"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Occipital bone",
+          "aliases": [
+            "occipital"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Sphenoid bone",
+          "aliases": [
+            "sphenoid"
+          ],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Ethmoid bone",
+          "aliases": [
+            "ethmoid"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Vomer",
+          "aliases": [],
+          "rarity": "krillion"
+        },
+        {
+          "text": "Parietal bone",
+          "aliases": [
+            "parietal"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Maxilla",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "Zygomatic bone",
+          "aliases": [
+            "zygomatic"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Nasal bone",
+          "aliases": [
+            "nasal"
+          ],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Lacrimal bone",
+          "aliases": [
+            "lacrimal"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Palatine bone",
+          "aliases": [
+            "palatine"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Inferior nasal concha",
+          "aliases": [],
+          "rarity": "very-rare"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea"
+      ]
+    },
+    {
+      "id": "instruments",
+      "category": "Music",
+      "prompt": "Name a woodwind instrument.",
+      "answers": [
+        {
+          "text": "Flute",
+          "aliases": [],
+          "rarity": "common"
+        },
+        {
+          "text": "Clarinet",
+          "aliases": [],
+          "rarity": "uncommon"
+        },
+        {
+          "text": "Saxophone",
+          "aliases": [
+            "sax"
+          ],
+          "rarity": "rare"
+        },
+        {
+          "text": "Oboe",
+          "aliases": [],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Bassoon",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Contrabassoon",
+          "aliases": [
+            "double bassoon"
+          ],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Heckelphone",
+          "aliases": [],
+          "rarity": "krillion"
+        },
+        {
+          "text": "Piccolo",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Recorder",
+          "aliases": [],
+          "rarity": "rare"
+        },
+        {
+          "text": "English horn",
+          "aliases": [
+            "cor anglais"
+          ],
+          "rarity": "very-rare"
+        },
+        {
+          "text": "Bass clarinet",
+          "aliases": [],
+          "rarity": "extreme"
+        },
+        {
+          "text": "Ocarina",
+          "aliases": [],
+          "rarity": "exceptional"
+        },
+        {
+          "text": "Shakuhachi",
+          "aliases": [],
+          "rarity": "rare"
+        }
+      ],
+      "rejected": [
+        "idk",
+        "no idea"
+      ]
+    }
+  ]
+}

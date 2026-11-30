@@ -2,46 +2,64 @@
   {
     "id": "common",
     "name": "Common",
-    "colour": "#b8d4db",
-    "description": "Just beneath the surface.",
+    "points": 1,
+    "colour": "#b5d7e3",
+    "effect": "quiet",
     "order": 0,
-    "celebrate": false,
-    "remainder": true
+    "description": "Common discovery"
   },
   {
     "id": "uncommon",
     "name": "Uncommon",
-    "colour": "#50d6a8",
-    "description": "A little further down.",
+    "points": 2,
+    "colour": "#75e3b1",
+    "effect": "quiet",
     "order": 1,
-    "celebrate": false,
-    "denominator": "4"
+    "description": "Uncommon discovery"
   },
   {
     "id": "rare",
     "name": "Rare",
-    "colour": "#65aaff",
-    "description": "Beyond the sunlight.",
+    "points": 3,
+    "colour": "#79bfff",
+    "effect": "glow",
     "order": 2,
-    "celebrate": false,
-    "denominator": "25"
+    "description": "Rare discovery"
   },
   {
-    "id": "deep-cut",
-    "name": "Deep Cut",
-    "colour": "#bd88ff",
-    "description": "From the midnight zone.",
+    "id": "very-rare",
+    "name": "Very Rare",
+    "points": 5,
+    "colour": "#c7a4ff",
+    "effect": "glow",
     "order": 3,
-    "celebrate": true,
-    "denominator": "1000000"
+    "description": "Very Rare discovery"
+  },
+  {
+    "id": "extreme",
+    "name": "Extremely Rare",
+    "points": 10,
+    "colour": "#ff91d7",
+    "effect": "burst",
+    "order": 4,
+    "description": "Extremely Rare discovery"
+  },
+  {
+    "id": "exceptional",
+    "name": "Exceptional",
+    "points": 25,
+    "colour": "#ffba74",
+    "effect": "burst",
+    "order": 5,
+    "description": "Exceptional discovery"
   },
   {
     "id": "krillion",
     "name": "One in a Krillion",
-    "colour": "#ffad42",
-    "description": "The impossible specimen.",
-    "order": 4,
-    "celebrate": true,
-    "denominator": "1000000000000"
+    "points": 100,
+    "colour": "#ffe38a",
+    "effect": "spectacular",
+    "order": 6,
+    "description": "One in a Krillion discovery"
   }
 ]
