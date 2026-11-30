@@ -1,0 +1,10 @@
+{
+  "title": "LARPSoc Krillion",
+  "tagline": "How deep can you go?",
+  "intro": "Descend into the unknown. Recover strange specimens, collect the impossible and uncover what lurks beneath.",
+  "accent": "#ff793d",
+  "button": "Dive in",
+  "storageKey": "larpsoc-krillion",
+  "hideUndiscovered": false,
+  "cooldown": 650
+}

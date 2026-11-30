@@ -1,0 +1,47 @@
+[
+  {
+    "id": "common",
+    "name": "Common",
+    "colour": "#b8d4db",
+    "description": "Just beneath the surface.",
+    "order": 0,
+    "celebrate": false,
+    "remainder": true
+  },
+  {
+    "id": "uncommon",
+    "name": "Uncommon",
+    "colour": "#50d6a8",
+    "description": "A little further down.",
+    "order": 1,
+    "celebrate": false,
+    "denominator": "4"
+  },
+  {
+    "id": "rare",
+    "name": "Rare",
+    "colour": "#65aaff",
+    "description": "Beyond the sunlight.",
+    "order": 2,
+    "celebrate": false,
+    "denominator": "25"
+  },
+  {
+    "id": "deep-cut",
+    "name": "Deep Cut",
+    "colour": "#bd88ff",
+    "description": "From the midnight zone.",
+    "order": 3,
+    "celebrate": true,
+    "denominator": "1000000"
+  },
+  {
+    "id": "krillion",
+    "name": "One in a Krillion",
+    "colour": "#ffad42",
+    "description": "The impossible specimen.",
+    "order": 4,
+    "celebrate": true,
+    "denominator": "1000000000000"
+  }
+]

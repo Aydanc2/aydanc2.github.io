@@ -1,0 +1,33 @@
+const fail = m => {throw new Error(m)};
+const obj = (v,p) => {if(!v || typeof v !== 'object' || Array.isArray(v)) fail(`${p}: expected object`); return v};
+const str = (v,p) => {if(typeof v !== 'string' || !v.trim() || v.length>2000) fail(`${p}: expected nonempty text (max 2000 characters)`); return v};
+const integer = (v,p) => {if(typeof v !== 'string' && !Number.isSafeInteger(v)) fail(`${p}: use a safe integer or decimal string`); if(!/^[1-9]\d{0,39}$/.test(String(v))) fail(`${p}: expected positive integer (up to 40 digits)`); return BigInt(v)};
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+export const fraction=(n,d)=>{const g=gcd(n,d);return [n/g,d/g]};
+export const add=([a,b],[c,d])=>fraction(a*d+c*b,b*d);
+const sub=([a,b],[c,d])=>fraction(a*d-c*b,b*d);
+const mul=([a,b],[c,d])=>fraction(a*c,b*d);
+const zero=[0n,1n], one=[1n,1n];
+const colour=(v,p)=>{if(!/^#[0-9a-fA-F]{6}$/.test(v))fail(`${p}: use #RRGGBB`);return v};
+const id=(v,p)=>{if(typeof v!=='string'||! /^[a-z0-9][a-z0-9-]{0,79}$/.test(v))fail(`${p}: invalid ID`);return v};
+const list=(v,p)=>{if(!Array.isArray(v)||v.length>5000)fail(`${p}: expected array, max 5000 entries`);return v};
+const unique=(arr,p)=>{const seen=new Set(); for(const x of arr){if(seen.has(x.id))fail(`${p}: duplicate ID ${x.id}`);seen.add(x.id)}return arr};
+const order=(v,p)=>{if(v===undefined)return 0;if(!Number.isSafeInteger(v))fail(`${p}: expected integer`);return v};
+const optional=(v,p,d='')=>v===undefined||v===''?d:str(v,p);
+const bool=(v,p,d=false)=>{if(v===undefined)return d;if(typeof v!=='boolean')fail(`${p}: expected boolean`);return v};
+const asset=(v,p)=>{if(!v)return '';if(typeof v!=='string'||!/^assets\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_.-]+\.(?:png|jpg|jpeg|webp|avif|svg|gif)$/i.test(v)||v.includes('..'))fail(`${p}: expected local image path under assets/`);return v};
+export function validate(raw){
+ const s=obj(raw.settings,'settings'); const settings={title:optional(s.title,'settings.title','LARPSoc Krillion'),tagline:optional(s.tagline,'settings.tagline','How deep can you go?'),intro:optional(s.intro,'settings.intro','Discover the unexpected.'),accent:colour(s.accent??'#ff793d','settings.accent'),button:optional(s.button,'settings.button','Dive in'),storageKey:id(s.storageKey??'larpsoc-krillion','settings.storageKey'),hideUndiscovered:bool(s.hideUndiscovered,'settings.hideUndiscovered'),cooldown:s.cooldown??650};
+ if(!Number.isInteger(settings.cooldown)||settings.cooldown<0||settings.cooldown>3000)fail('settings.cooldown: expected 0–3000 milliseconds');
+ const rarities=unique(list(raw.rarities,'rarities').map((x,i)=>{const p=`rarities[${i}]`;obj(x,p);return {id:id(x.id,p+'.id'),name:str(x.name,p+'.name'),description:optional(x.description,p+'.description'),colour:colour(x.colour,p+'.colour'),order:order(x.order,p+'.order'),celebrate:bool(x.celebrate,p+'.celebrate'),probability:x.remainder===true?null:fraction(integer(x.numerator??1,p+'.numerator'),integer(x.denominator,p+'.denominator'))}}),'rarities').sort((a,b)=>a.order-b.order);
+ if(!rarities.length)fail('rarities: at least one required'); let sum=zero; const rest=rarities.filter(r=>r.probability===null);if(rest.length>1)fail('rarities: only one remainder tier allowed');for(const r of rarities){if(r.probability)sum=add(sum,r.probability)}if(sum[0]>sum[1])fail('rarities: probabilities exceed 100%');if(rest.length){rest[0].probability=sub(one,sum);if(rest[0].probability[0]===0n)fail('rarities: remainder is zero')}else if(sum[0]!==sum[1])fail('rarities: probabilities must sum to 100% or use a remainder tier');
+ const categories=unique(list(raw.categories,'categories').map((x,i)=>{const p=`categories[${i}]`;obj(x,p);return {id:id(x.id,p+'.id'),name:str(x.name,p+'.name'),description:optional(x.description,p+'.description'),order:order(x.order,p+'.order')}}),'categories').sort((a,b)=>a.order-b.order);
+ const collections=unique(list(raw.collections??[],'collections').map((x,i)=>{const p=`collections[${i}]`;obj(x,p);return {id:id(x.id,p+'.id'),name:str(x.name,p+'.name'),description:optional(x.description,p+'.description'),order:order(x.order,p+'.order')}}),'collections').sort((a,b)=>a.order-b.order);
+ const items=unique(list(raw.items,'items').map((x,i)=>{const p=`items[${i}]`;obj(x,p);const rarity=id(x.rarity,p+'.rarity'),category=id(x.category,p+'.category');if(!rarities.some(r=>r.id===rarity))fail(`${p}: unknown rarity ${rarity}`);if(!categories.some(c=>c.id===category))fail(`${p}: unknown category ${category}`);const groups=list(x.collections??[],p+'.collections').map(c=>{if(!collections.some(g=>g.id===c))fail(`${p}: unknown collection ${c}`);return c}); const metadata=Object.entries(obj(x.metadata??{},p+'.metadata')).map(([k,v])=>[str(k,p+'.metadata key'),str(v,p+'.metadata value')]);return {id:id(x.id,p+'.id'),name:str(x.name,p+'.name'),description:optional(x.description,p+'.description'),image:asset(x.image,p+'.image'),rarity,category,collections:groups,metadata,weight:integer(x.weight??1,p+'.weight'),order:order(x.order,p+'.order'),featured:bool(x.featured,p+'.featured')}}),'items').sort((a,b)=>a.order-b.order);
+ for(const r of rarities){r.items=items.filter(i=>i.rarity===r.id);if(!r.items.length)fail(`rarity ${r.id}: needs at least one item`);r.total=r.items.reduce((a,i)=>a+i.weight,0n);for(const i of r.items)i.probability=mul(r.probability,[i.weight,r.total])}
+ let denominator=1n;for(const r of rarities)denominator=denominator/gcd(denominator,r.probability[1])*r.probability[1];if(denominator.toString(2).length>4096)fail('rarities: combined denominator exceeds 4096 bits');return {settings,rarities,categories,collections,items,denominator};
+}
+export function randomBelow(n,crypto=globalThis.crypto){if(n<=0n)fail('Invalid random range');if(n===1n)return 0n;const bits=(n-1n).toString(2).length, bytes=Math.ceil(bits/8), mask=(1n<<BigInt(bits))-1n;while(true){const a=crypto.getRandomValues(new Uint8Array(bytes));let v=0n;for(const b of a)v=(v<<8n)|BigInt(b);v &=mask;if(v<n)return v}}
+export function draw(model,random=randomBelow){let x=random(model.denominator);for(const r of model.rarities){const w=r.probability[0]*(model.denominator/r.probability[1]);if(x<w){let y=random(r.total);for(const i of r.items){if(y<i.weight)return i;y-=i.weight}}x-=w}fail('Random selection failed')}
+export function odds([n,d]){if(n===0n)return '0%';if(d%n===0n)return `1 in ${(d/n).toLocaleString('en-GB')}`;return `${n.toLocaleString('en-GB')} in ${d.toLocaleString('en-GB')}`}
+export function percent([n,d]){const scale=10n**14n;const q=n*100n*scale/d; if(q===0n&&n>0n)return '<0.00000000000001%';const whole=q/scale,tail=(q%scale).toString().padStart(14,'0').replace(/0+$/,'');return `${n*100n*scale%d?'≈':''}${whole}${tail?'.'+tail:''}%`}
