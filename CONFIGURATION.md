@@ -25,3 +25,6 @@ The array order is the play order. Each question has at least one accepted answe
 
 ## Settings
 `title`, `tagline`, `intro`: game text. `questionsPerDive`: must be 7. `metresPerPoint`: positive safe integer. `allowReplay`: false by default (true adds a reset button to completed dives). `shareTemplate`: supports {title}, {date}, {rows}, {points}, {depth}. `shareRow`: supports {number}, {rarity}, {points}, {depth}. Use JSON escaped newlines. Unknown placeholders appear literally. Sharing copies the summary without revealing answers. Layout, navigation text, feedback copy and sprite art remain in source/assets. No administration panel.
+
+## AI checking
+Set `aiEndpoint` in settings.json to the deployed HTTPS workers.dev URL ending in `/check`. Empty disables AI. AI matches unknown wording to existing answers; scores always come from rarities.json. See AI-SETUP.md.

@@ -1,3 +1,7 @@
+# LARPSoc Krillion v3 — Deep Dive edition
+
+New full-screen pixel-art ocean, cyan/pink retro UI, AI-assisted answer checking and expandable result answer banks. See [AI-SETUP.md](AI-SETUP.md) for secure Cloudflare setup. The frontend remains static; AI requires a separate Worker.
+
 # LARPSoc Krillion v2
 A static, independent seven-question daily trivia game. No loot, random selection, backend, dependencies, accounts or fees. Each correct answer is assigned a rarity by the editor. Default maximum 700 points / 7,000 m.
 
