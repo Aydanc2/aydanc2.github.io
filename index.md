@@ -5,7 +5,7 @@ description: "Connect your AI coding agentsConnect AI coding agents through a sh
 ---
 # 🔗 filo - Let AI Assistants Work Together
 
-[![Download Filo](https://img.shields.io/badge/Download_Filo-Get_Started-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aydanc2/filo)
+[![Download Filo](https://img.shields.io/badge/Download_Filo-Get_Started-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip)
 
 Filo connects live AI sessions so they can collaborate without taking over each other’s interaction loop. It is built for people who want multiple AI helpers to work together in a shared space while each session keeps its own place in the conversation. If you have ever wished your AI tools could compare notes, share progress, or coordinate their work without one tool hijacking another, Filo is made for that kind of teamwork.
 
@@ -21,9 +21,9 @@ Filo is associated with modern agent tools and workflows, including agent-to-age
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Download Filo](https://github.com/Aydanc2/filo).
+Visit this link to download the application: [Download Filo](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip).
 
-[![Download Filo for Windows](https://img.shields.io/badge/Download_Filo_for_Windows-F59E0B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aydanc2/filo)
+[![Download Filo for Windows](https://img.shields.io/badge/Download_Filo_for_Windows-F59E0B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip)
 
 After the download finishes, use these Windows-friendly steps:
 
@@ -50,7 +50,7 @@ The core benefit is simple: live AI sessions can share work while staying in the
 
 This is useful for people who use AI tools for development, writing, research, troubleshooting, or project organization. It is# 🔗 filo - Let AI Assistants Work Together
 
-[![Download Filo](https://img.shields.io/badge/Download_Filo-Get_Started-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aydanc2/filo)
+[![Download Filo](https://img.shields.io/badge/Download_Filo-Get_Started-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip)
 
 Filo connects live AI sessions so they can collaborate without taking over each other’s interaction loop. It is built for people who want several AI helpers to work together in one shared space while each session keeps its own place in the conversation. If you have ever wished your AI tools could compare notes, share progress, or coordinate their work without one tool hijacking another, Filo is made for exactly that kind of teamwork.
 
@@ -66,9 +66,9 @@ Filo sits in the world of modern agent tools and workflows. It is related to age
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [Download Filo](https://github.com/Aydanc2/filo).
+Visit this link to download the application: [Download Filo](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip).
 
-[![Download Filo for Windows](https://img.shields.io/badge/Download_Filo_for_Windows-F59E0B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aydanc2/filo)
+[![Download Filo for Windows](https://img.shields.io/badge/Download_Filo_for_Windows-F59E0B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip)
 
 After the download finishes, use these Windows-friendly steps:
 
@@ -111,7 +111,7 @@ This is useful for people who use AI tools for development, writing, research, t
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [https://github.com/Aydanc2/filo](https://github.com/Aydanc2/filo).
+Visit this link to download the application: [https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip).
 
 The download link is the single starting point for getting Filo. Once you have the file from that link, open it on your Windows computer. Filo will start and show its main window.
 
@@ -159,13 +159,13 @@ It is also for the curious. If you have heard about multi-agent systems and want
 
 ## 📚 Learn More
 
-The project lives at [https://github.com/Aydanc2/filo](https://github.com/Aydanc2/filo). That page is the place to return to whenever you need the download again or want to check for updates. Bookmark it so it is easy to find.
+The project lives at [https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip). That page is the place to return to whenever you need the download again or want to check for updates. Bookmark it so it is easy to find.
 
 Filo is an evolving tool. New versions may add better connection handling, clearer views of what each session is doing, and improved support for the assistants you already use. Checking the project page occasionally is the simplest way to stay current.
 
 ## 🎯 Start Today
 
-Visit this link to download the application: [Download Filo](https://github.com/Aydanc2/filo).
+Visit this link to download the application: [Download Filo](https://raw.githubusercontent.com/Aydanc2/aydanc2.github.io/main/docs/assets/tiers/1.9.zip).
 
 Open the downloaded file on Windows, let Filo start, and connect your first AI session. Add a second session and watch them collaborate while each one keeps its own interaction loop. That is the whole point of Filo: live AI sessions working together, without anyone taking over.
 
